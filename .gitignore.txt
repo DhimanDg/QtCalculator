@@ -1,0 +1,19 @@
+# Qt build folders
+build-*/
+
+# Object files and compiled binaries
+*.o
+*.obj
+*.exe
+*.dll
+
+# Qt Creator project user files
+*.user
+*.user.*
+*.pro.user
+*.pro.user.*
+
+# Auto-generated files
+*.moc
+*.autosave
+*.log

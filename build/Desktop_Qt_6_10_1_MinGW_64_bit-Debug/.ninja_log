@@ -1,0 +1,21 @@
+# ninja log v7
+19	2326	7895605353549605	Calc_autogen/timestamp	acce1bcd65690790
+19	2326	7895605353549605	Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+19	2326	7895605353549605	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/timestamp	acce1bcd65690790
+19	2326	7895605353549605	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+2340	8903	7895605355975210	CMakeFiles/Calc.dir/Calc_autogen/mocs_compilation.cpp.obj	c1b7b2d1adbb882f
+2348	8975	7895605356055212	CMakeFiles/Calc.dir/main.cpp.obj	44730c0e57b9c117
+59	311	7895606899812438	Calc_autogen/timestamp	acce1bcd65690790
+59	311	7895606899812438	Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+59	311	7895606899812438	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/timestamp	acce1bcd65690790
+59	311	7895606899812438	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+72	472	7895607680495794	Calc_autogen/timestamp	acce1bcd65690790
+72	472	7895607680495794	Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+72	472	7895607680495794	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/timestamp	acce1bcd65690790
+72	472	7895607680495794	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+81	642	7895609239328683	Calc_autogen/timestamp	acce1bcd65690790
+81	642	7895609239328683	Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+81	642	7895609239328683	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/timestamp	acce1bcd65690790
+81	642	7895609239328683	C:/Users/DELL/Downloads/Calc/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Calc_autogen/mocs_compilation.cpp	acce1bcd65690790
+644	7334	7895609244960149	CMakeFiles/Calc.dir/calc.cpp.obj	9ba2cb6098f180d7
+7335	8027	7895609311860459	Calc.exe	99d9abfe2e0fbc0f
